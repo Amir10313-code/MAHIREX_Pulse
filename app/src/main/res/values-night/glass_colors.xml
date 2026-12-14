@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gw_bg_top">#B3141C45</color>
+    <color name="gw_bg_bottom">#CC070B24</color>
+    <color name="gw_border">#33FFFFFF</color>
+    <color name="gw_sheen">#1FFFFFFF</color>
+</resources>

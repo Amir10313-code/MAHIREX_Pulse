@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- glass widget background, day (the night version is in values-night) -->
+    <color name="gw_bg_top">#D9FFFFFF</color>
+    <color name="gw_bg_bottom">#B3E6E8FF</color>
+    <color name="gw_border">#99FFFFFF</color>
+    <color name="gw_sheen">#40FFFFFF</color>
+</resources>
